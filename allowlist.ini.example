@@ -1,0 +1,14 @@
+# Ghost Messenger Relay device allowlist.
+#
+# Every key is a device PeerID allowed to reserve and use relay circuits.
+# Section names are human-readable account labels only; they do not affect
+# access control. Values are optional device names.
+#
+# Replace the placeholder peer IDs below with real ones.
+
+[account-alice]
+12D3KooW... = Pixel
+12D3KooW... = Laptop
+
+[account-bob]
+12D3KooW... = Desktop

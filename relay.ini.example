@@ -1,0 +1,41 @@
+# Ghost Messenger Relay configuration.
+# Relative paths are resolved against the directory of this file.
+
+[server]
+# Ed25519 identity key. Created with mode 0600 on first start.
+identity = relay.key
+
+# Comma-separated listen multiaddrs.
+listen = /ip4/0.0.0.0/tcp/4001, /ip4/0.0.0.0/udp/4001/quic-v1
+
+# Optional TLS/WebSocket endpoint on TCP 443 for strict networks.
+# Core dials it as /dns4/relay.example/tcp/443/tls/ws/p2p/<peer-id>.
+# The certificate must be trusted by the client's system roots for the domain.
+# listen = /ip4/0.0.0.0/tcp/4001, /ip4/0.0.0.0/udp/4001/quic-v1, /ip4/0.0.0.0/tcp/8443/tls/ws
+# tls_cert = /etc/letsencrypt/live/relay.example/fullchain.pem
+# tls_key = /etc/letsencrypt/live/relay.example/privkey.pem
+
+# Optional public dial addresses without /p2p/<peer-id>.
+# Used for startup output and reservation addresses. When empty, listen
+# addresses are used.
+# announce = /dns4/relay.example/tcp/4001, /dns4/relay.example/udp/4001/quic-v1, /dns4/relay.example/tcp/8443/tls/ws
+
+[allowlist]
+path = allowlist.ini
+
+[limits]
+# Relay reservations and circuits.
+max_reservations = 64
+max_reservations_per_ip = 16
+max_reservations_per_asn = 32
+max_circuits_per_peer = 16
+reservation_ttl = 1h
+
+# Per-direction limits for one relayed connection.
+# 10737418240 = 10 GiB; 24h is enough for large file transfers.
+max_relayed_bytes = 10737418240
+max_relayed_duration = 24h
+
+# Host connection manager and resource manager bounds.
+max_connections = 128
+max_memory_mb = 512

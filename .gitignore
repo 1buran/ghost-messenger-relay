@@ -29,6 +29,11 @@ go.work.sum
 # env file
 .env
 
+# Local relay configuration and identity
+relay.ini
+allowlist.ini
+relay.key
+
 # Editor/IDE
 # .idea/
 # .vscode/
