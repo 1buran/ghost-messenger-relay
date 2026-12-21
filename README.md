@@ -9,16 +9,16 @@ impossible. Relayed connections stay end-to-end encrypted and authenticated by
 libp2p between the peers; the relay sees peer IDs, addresses and traffic
 volume, but not message content.
 
-Core support for pointing a node at a relay is coming in the next Ghost
-Messenger release. A working example relay is already provided by this
-repository: the `cmd/relay` server, `relay.ini.example` and
-`allowlist.ini.example`. No public relay is run by the project; each operator
+Core support for pointing a node at a relay has been available since Ghost
+Messenger v0.40.0. This repository provides the relay server (`cmd/relay`), its
+example configuration and allowlist (`relay.ini.example`,
+`allowlist.ini.example`). No public relay is run by the project; each operator
 runs their own instance.
 
 ## How Ghost Messenger uses it
 
-Once the upcoming core release is installed, open Settings → Network and set
-`Relay` to one of the dial multiaddrs printed by the relay, for example:
+Open Settings → Network and set `Relay` to one of the dial multiaddrs printed
+by the relay, for example:
 
 ```text
 /ip4/203.0.113.10/tcp/4001/p2p/12D3KooW...

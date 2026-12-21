@@ -20,3 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   limits.
 - Example configuration files, operator documentation and local unit and
   libp2p integration tests.
+
+### Changed
+
+- Dependency stack aligned with core v0.43.1, including libp2p v0.55.0.

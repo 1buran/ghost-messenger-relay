@@ -7,7 +7,7 @@ allowlist for Ghost Messenger.
 
 - [x] Standalone Go 1.27 service using libp2p circuit relay v2
   (`libp2p.EnableRelayService`) compatible with the libp2p version used by the
-  core (`v0.49.0`).
+  core (`v0.55.0`).
 - [x] Stable relay identity: generate/load an Ed25519 key, print full dial
   multiaddrs with `/p2p/<peer-id>` (and DNS examples) for Settings → Network →
   Relay.
