@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v0.1.0] - 2026-12-21
+
 ### Added
 
 - Self-hosted libp2p circuit relay v2 service with TCP/QUIC listeners and an
